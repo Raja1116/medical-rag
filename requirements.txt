@@ -1,0 +1,39 @@
+# Core RAG Components
+langchain
+langchain-community
+langchain-chroma
+langgraph
+langchain-ollama
+langchain_openai
+
+# Vector Database
+chromadb
+
+# Embeddings (Medical-optimized)
+sentence-transformers
+transformers
+
+# LLM Models
+ollama
+
+# Document Processing
+pypdf
+pyMupdf
+python-docx
+
+# Database
+#sqlite3  # Built-in Python
+
+# Web Framework (for API)
+fastapi
+uvicorn
+
+# Utilities
+python-dotenv
+pydantic
+numpy
+pandas
+
+# Search Enhancement (for hybrid search)
+rank-bm25
+requests
